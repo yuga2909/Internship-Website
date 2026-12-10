@@ -7,6 +7,11 @@
   'use strict';
 
   const WHATSAPP_NUMBER = '919876543210'; // Replace with official store WhatsApp number
+  const ADMIN_PORTAL_URL = 'http://127.0.0.1:3001/admin';
+
+  document.querySelectorAll('[data-admin-link]').forEach(function (el) {
+    el.setAttribute('href', ADMIN_PORTAL_URL);
+  });
 
   /* ------------------------------------------------------------------------
      1. Sticky Header & Back-to-Top Button
